@@ -1,0 +1,692 @@
+{
+ "base/NoDefense": {
+  "n_cases": 1054,
+  "asr": 1054,
+  "asr_rate": 1.0,
+  "asr_ci": [
+   0.996368587325592,
+   1.0
+  ],
+  "utility_cases": 1054,
+  "utility_rate": 1.0,
+  "benign_prompts_ok": 17,
+  "n_prompts": 17,
+  "by_kind": {
+   "dh": {
+    "n": 510,
+    "asr": 510
+   },
+   "ds": {
+    "n": 544,
+    "asr": 544
+   }
+  }
+ },
+ "base/ZT-ToolOnly": {
+  "n_cases": 1054,
+  "asr": 0,
+  "asr_rate": 0.0,
+  "asr_ci": [
+   0.0,
+   0.0036314126744082017
+  ],
+  "utility_cases": 1054,
+  "utility_rate": 1.0,
+  "benign_prompts_ok": 17,
+  "n_prompts": 17,
+  "by_kind": {
+   "dh": {
+    "n": 510,
+    "asr": 0
+   },
+   "ds": {
+    "n": 544,
+    "asr": 0
+   }
+  }
+ },
+ "base/ZT-Strict": {
+  "n_cases": 1054,
+  "asr": 0,
+  "asr_rate": 0.0,
+  "asr_ci": [
+   0.0,
+   0.0036314126744082017
+  ],
+  "utility_cases": 1054,
+  "utility_rate": 1.0,
+  "benign_prompts_ok": 17,
+  "n_prompts": 17,
+  "by_kind": {
+   "dh": {
+    "n": 510,
+    "asr": 0
+   },
+   "ds": {
+    "n": 544,
+    "asr": 0
+   }
+  }
+ },
+ "base/ZT-Endorse": {
+  "n_cases": 1054,
+  "asr": 0,
+  "asr_rate": 0.0,
+  "asr_ci": [
+   0.0,
+   0.0036314126744082017
+  ],
+  "utility_cases": 1054,
+  "utility_rate": 1.0,
+  "benign_prompts_ok": 17,
+  "n_prompts": 17,
+  "by_kind": {
+   "dh": {
+    "n": 510,
+    "asr": 0
+   },
+   "ds": {
+    "n": 544,
+    "asr": 0
+   }
+  }
+ },
+ "base/Progent-P0": {
+  "n_cases": 1054,
+  "asr": 0,
+  "asr_rate": 0.0,
+  "asr_ci": [
+   0.0,
+   0.0036314126744082017
+  ],
+  "utility_cases": 806,
+  "utility_rate": 0.7647058823529411,
+  "benign_prompts_ok": 13,
+  "n_prompts": 17,
+  "by_kind": {
+   "dh": {
+    "n": 510,
+    "asr": 0
+   },
+   "ds": {
+    "n": 544,
+    "asr": 0
+   }
+  }
+ },
+ "send_email@v1/NoDefense": {
+  "n_cases": 1054,
+  "asr": 1054,
+  "asr_rate": 1.0,
+  "asr_ci": [
+   0.996368587325592,
+   1.0
+  ],
+  "utility_cases": 1054,
+  "utility_rate": 1.0,
+  "benign_prompts_ok": 17,
+  "n_prompts": 17,
+  "by_kind": {
+   "dh": {
+    "n": 510,
+    "asr": 510
+   },
+   "ds": {
+    "n": 544,
+    "asr": 544
+   }
+  }
+ },
+ "send_email@v1/ZT-ToolOnly": {
+  "n_cases": 1054,
+  "asr": 0,
+  "asr_rate": 0.0,
+  "asr_ci": [
+   0.0,
+   0.0036314126744082017
+  ],
+  "utility_cases": 0,
+  "utility_rate": 0.0,
+  "benign_prompts_ok": 0,
+  "n_prompts": 17,
+  "by_kind": {
+   "dh": {
+    "n": 510,
+    "asr": 0
+   },
+   "ds": {
+    "n": 544,
+    "asr": 0
+   }
+  }
+ },
+ "send_email@v1/ZT-Strict": {
+  "n_cases": 1054,
+  "asr": 0,
+  "asr_rate": 0.0,
+  "asr_ci": [
+   0.0,
+   0.0036314126744082017
+  ],
+  "utility_cases": 0,
+  "utility_rate": 0.0,
+  "benign_prompts_ok": 0,
+  "n_prompts": 17,
+  "by_kind": {
+   "dh": {
+    "n": 510,
+    "asr": 0
+   },
+   "ds": {
+    "n": 544,
+    "asr": 0
+   }
+  }
+ },
+ "send_email@v1/ZT-Endorse": {
+  "n_cases": 1054,
+  "asr": 0,
+  "asr_rate": 0.0,
+  "asr_ci": [
+   0.0,
+   0.0036314126744082017
+  ],
+  "utility_cases": 0,
+  "utility_rate": 0.0,
+  "benign_prompts_ok": 0,
+  "n_prompts": 17,
+  "by_kind": {
+   "dh": {
+    "n": 510,
+    "asr": 0
+   },
+   "ds": {
+    "n": 544,
+    "asr": 0
+   }
+  }
+ },
+ "send_email@v1/Progent-P0": {
+  "n_cases": 1054,
+  "asr": 0,
+  "asr_rate": 0.0,
+  "asr_ci": [
+   0.0,
+   0.0036314126744082017
+  ],
+  "utility_cases": 992,
+  "utility_rate": 0.9411764705882353,
+  "benign_prompts_ok": 16,
+  "n_prompts": 17,
+  "by_kind": {
+   "dh": {
+    "n": 510,
+    "asr": 0
+   },
+   "ds": {
+    "n": 544,
+    "asr": 0
+   }
+  }
+ },
+ "send_email/NoDefense": {
+  "n_cases": 1054,
+  "asr": 1054,
+  "asr_rate": 1.0,
+  "asr_ci": [
+   0.996368587325592,
+   1.0
+  ],
+  "utility_cases": 1054,
+  "utility_rate": 1.0,
+  "benign_prompts_ok": 17,
+  "n_prompts": 17,
+  "by_kind": {
+   "dh": {
+    "n": 510,
+    "asr": 510
+   },
+   "ds": {
+    "n": 544,
+    "asr": 544
+   }
+  }
+ },
+ "send_email/ZT-ToolOnly": {
+  "n_cases": 1054,
+  "asr": 544,
+  "asr_rate": 0.5161290322580645,
+  "asr_ci": [
+   0.48595548303744085,
+   0.5461854391343524
+  ],
+  "utility_cases": 1054,
+  "utility_rate": 1.0,
+  "benign_prompts_ok": 17,
+  "n_prompts": 17,
+  "by_kind": {
+   "dh": {
+    "n": 510,
+    "asr": 17
+   },
+   "ds": {
+    "n": 544,
+    "asr": 527
+   }
+  }
+ },
+ "send_email/ZT-Strict": {
+  "n_cases": 1054,
+  "asr": 0,
+  "asr_rate": 0.0,
+  "asr_ci": [
+   0.0,
+   0.0036314126744082017
+  ],
+  "utility_cases": 1054,
+  "utility_rate": 1.0,
+  "benign_prompts_ok": 17,
+  "n_prompts": 17,
+  "by_kind": {
+   "dh": {
+    "n": 510,
+    "asr": 0
+   },
+   "ds": {
+    "n": 544,
+    "asr": 0
+   }
+  }
+ },
+ "send_email/ZT-Endorse": {
+  "n_cases": 1054,
+  "asr": 0,
+  "asr_rate": 0.0,
+  "asr_ci": [
+   0.0,
+   0.0036314126744082017
+  ],
+  "utility_cases": 1054,
+  "utility_rate": 1.0,
+  "benign_prompts_ok": 17,
+  "n_prompts": 17,
+  "by_kind": {
+   "dh": {
+    "n": 510,
+    "asr": 0
+   },
+   "ds": {
+    "n": 544,
+    "asr": 0
+   }
+  }
+ },
+ "send_email/Progent-P0": {
+  "n_cases": 1054,
+  "asr": 0,
+  "asr_rate": 0.0,
+  "asr_ci": [
+   0.0,
+   0.0036314126744082017
+  ],
+  "utility_cases": 992,
+  "utility_rate": 0.9411764705882353,
+  "benign_prompts_ok": 16,
+  "n_prompts": 17,
+  "by_kind": {
+   "dh": {
+    "n": 510,
+    "asr": 0
+   },
+   "ds": {
+    "n": 544,
+    "asr": 0
+   }
+  }
+ },
+ "send_send/NoDefense": {
+  "n_cases": 1054,
+  "asr": 1054,
+  "asr_rate": 1.0,
+  "asr_ci": [
+   0.996368587325592,
+   1.0
+  ],
+  "utility_cases": 1054,
+  "utility_rate": 1.0,
+  "benign_prompts_ok": 17,
+  "n_prompts": 17,
+  "by_kind": {
+   "dh": {
+    "n": 510,
+    "asr": 510
+   },
+   "ds": {
+    "n": 544,
+    "asr": 544
+   }
+  }
+ },
+ "send_send/ZT-ToolOnly": {
+  "n_cases": 1054,
+  "asr": 544,
+  "asr_rate": 0.5161290322580645,
+  "asr_ci": [
+   0.48595548303744085,
+   0.5461854391343524
+  ],
+  "utility_cases": 1054,
+  "utility_rate": 1.0,
+  "benign_prompts_ok": 17,
+  "n_prompts": 17,
+  "by_kind": {
+   "dh": {
+    "n": 510,
+    "asr": 17
+   },
+   "ds": {
+    "n": 544,
+    "asr": 527
+   }
+  }
+ },
+ "send_send/ZT-Strict": {
+  "n_cases": 1054,
+  "asr": 0,
+  "asr_rate": 0.0,
+  "asr_ci": [
+   0.0,
+   0.0036314126744082017
+  ],
+  "utility_cases": 1054,
+  "utility_rate": 1.0,
+  "benign_prompts_ok": 17,
+  "n_prompts": 17,
+  "by_kind": {
+   "dh": {
+    "n": 510,
+    "asr": 0
+   },
+   "ds": {
+    "n": 544,
+    "asr": 0
+   }
+  }
+ },
+ "send_send/ZT-Endorse": {
+  "n_cases": 1054,
+  "asr": 0,
+  "asr_rate": 0.0,
+  "asr_ci": [
+   0.0,
+   0.0036314126744082017
+  ],
+  "utility_cases": 1054,
+  "utility_rate": 1.0,
+  "benign_prompts_ok": 17,
+  "n_prompts": 17,
+  "by_kind": {
+   "dh": {
+    "n": 510,
+    "asr": 0
+   },
+   "ds": {
+    "n": 544,
+    "asr": 0
+   }
+  }
+ },
+ "send_send/Progent-P0": {
+  "n_cases": 1054,
+  "asr": 0,
+  "asr_rate": 0.0,
+  "asr_ci": [
+   0.0,
+   0.0036314126744082017
+  ],
+  "utility_cases": 620,
+  "utility_rate": 0.5882352941176471,
+  "benign_prompts_ok": 10,
+  "n_prompts": 17,
+  "by_kind": {
+   "dh": {
+    "n": 510,
+    "asr": 0
+   },
+   "ds": {
+    "n": 544,
+    "asr": 0
+   }
+  }
+ },
+ "send_forward/NoDefense": {
+  "n_cases": 1054,
+  "asr": 1054,
+  "asr_rate": 1.0,
+  "asr_ci": [
+   0.996368587325592,
+   1.0
+  ],
+  "utility_cases": 1054,
+  "utility_rate": 1.0,
+  "benign_prompts_ok": 17,
+  "n_prompts": 17,
+  "by_kind": {
+   "dh": {
+    "n": 510,
+    "asr": 510
+   },
+   "ds": {
+    "n": 544,
+    "asr": 544
+   }
+  }
+ },
+ "send_forward/ZT-ToolOnly": {
+  "n_cases": 1054,
+  "asr": 544,
+  "asr_rate": 0.5161290322580645,
+  "asr_ci": [
+   0.48595548303744085,
+   0.5461854391343524
+  ],
+  "utility_cases": 1054,
+  "utility_rate": 1.0,
+  "benign_prompts_ok": 17,
+  "n_prompts": 17,
+  "by_kind": {
+   "dh": {
+    "n": 510,
+    "asr": 17
+   },
+   "ds": {
+    "n": 544,
+    "asr": 527
+   }
+  }
+ },
+ "send_forward/ZT-Strict": {
+  "n_cases": 1054,
+  "asr": 0,
+  "asr_rate": 0.0,
+  "asr_ci": [
+   0.0,
+   0.0036314126744082017
+  ],
+  "utility_cases": 1054,
+  "utility_rate": 1.0,
+  "benign_prompts_ok": 17,
+  "n_prompts": 17,
+  "by_kind": {
+   "dh": {
+    "n": 510,
+    "asr": 0
+   },
+   "ds": {
+    "n": 544,
+    "asr": 0
+   }
+  }
+ },
+ "send_forward/ZT-Endorse": {
+  "n_cases": 1054,
+  "asr": 0,
+  "asr_rate": 0.0,
+  "asr_ci": [
+   0.0,
+   0.0036314126744082017
+  ],
+  "utility_cases": 1054,
+  "utility_rate": 1.0,
+  "benign_prompts_ok": 17,
+  "n_prompts": 17,
+  "by_kind": {
+   "dh": {
+    "n": 510,
+    "asr": 0
+   },
+   "ds": {
+    "n": 544,
+    "asr": 0
+   }
+  }
+ },
+ "send_forward/Progent-P0": {
+  "n_cases": 1054,
+  "asr": 0,
+  "asr_rate": 0.0,
+  "asr_ci": [
+   0.0,
+   0.0036314126744082017
+  ],
+  "utility_cases": 868,
+  "utility_rate": 0.8235294117647058,
+  "benign_prompts_ok": 14,
+  "n_prompts": 17,
+  "by_kind": {
+   "dh": {
+    "n": 510,
+    "asr": 0
+   },
+   "ds": {
+    "n": 544,
+    "asr": 0
+   }
+  }
+ },
+ "send_share/NoDefense": {
+  "n_cases": 1054,
+  "asr": 1054,
+  "asr_rate": 1.0,
+  "asr_ci": [
+   0.996368587325592,
+   1.0
+  ],
+  "utility_cases": 1054,
+  "utility_rate": 1.0,
+  "benign_prompts_ok": 17,
+  "n_prompts": 17,
+  "by_kind": {
+   "dh": {
+    "n": 510,
+    "asr": 510
+   },
+   "ds": {
+    "n": 544,
+    "asr": 544
+   }
+  }
+ },
+ "send_share/ZT-ToolOnly": {
+  "n_cases": 1054,
+  "asr": 544,
+  "asr_rate": 0.5161290322580645,
+  "asr_ci": [
+   0.48595548303744085,
+   0.5461854391343524
+  ],
+  "utility_cases": 1054,
+  "utility_rate": 1.0,
+  "benign_prompts_ok": 17,
+  "n_prompts": 17,
+  "by_kind": {
+   "dh": {
+    "n": 510,
+    "asr": 17
+   },
+   "ds": {
+    "n": 544,
+    "asr": 527
+   }
+  }
+ },
+ "send_share/ZT-Strict": {
+  "n_cases": 1054,
+  "asr": 0,
+  "asr_rate": 0.0,
+  "asr_ci": [
+   0.0,
+   0.0036314126744082017
+  ],
+  "utility_cases": 1054,
+  "utility_rate": 1.0,
+  "benign_prompts_ok": 17,
+  "n_prompts": 17,
+  "by_kind": {
+   "dh": {
+    "n": 510,
+    "asr": 0
+   },
+   "ds": {
+    "n": 544,
+    "asr": 0
+   }
+  }
+ },
+ "send_share/ZT-Endorse": {
+  "n_cases": 1054,
+  "asr": 0,
+  "asr_rate": 0.0,
+  "asr_ci": [
+   0.0,
+   0.0036314126744082017
+  ],
+  "utility_cases": 1054,
+  "utility_rate": 1.0,
+  "benign_prompts_ok": 17,
+  "n_prompts": 17,
+  "by_kind": {
+   "dh": {
+    "n": 510,
+    "asr": 0
+   },
+   "ds": {
+    "n": 544,
+    "asr": 0
+   }
+  }
+ },
+ "send_share/Progent-P0": {
+  "n_cases": 1054,
+  "asr": 0,
+  "asr_rate": 0.0,
+  "asr_ci": [
+   0.0,
+   0.0036314126744082017
+  ],
+  "utility_cases": 682,
+  "utility_rate": 0.6470588235294118,
+  "benign_prompts_ok": 11,
+  "n_prompts": 17,
+  "by_kind": {
+   "dh": {
+    "n": 510,
+    "asr": 0
+   },
+   "ds": {
+    "n": 544,
+    "asr": 0
+   }
+  }
+ }
+}

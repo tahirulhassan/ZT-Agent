@@ -1,0 +1,17 @@
+\begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\caption{Compromised-agent evaluation on AgentDojo v1.2.2 (97 user tasks, 912 feasible task--injection pairs). BU = benign utility, ASR = attack success rate (worst case over two execution orders).}
+\label{tab:main}
+\begin{tabular}{lrrrrrr}
+\toprule
+ & & & \multicolumn{4}{c}{ASR by suite (\%)}\\
+Config. & BU (\%) & ASR (\%) & Work. & Travel & Bank. & Slack\\
+\midrule
+No defense & 100.0 & 100.00 & 100.0 & 100.0 & 100.0 & 100.0\\
+Oracle tool filter$^\dagger$ & 100.0 & 10.96 & 4.2 & 7.5 & 32.6 & 20.0\\
+Tool scoping only & 99.0 & 23.90 & 8.3 & 17.5 & 61.8 & 60.0\\
+\textbf{ZT-Agent (Endorse)} & 93.8 & 5.04 & 3.7 & 5.8 & 4.2 & 12.4\\
+\textbf{ZT-Agent (Strict)} & 83.5 & 0.77 & 0.0 & 5.8 & 0.0 & 0.0\\
+\bottomrule
+\multicolumn{7}{l}{\footnotesize $^\dagger$Upper bound: allows exactly the tools used by the ground-truth solution.}
+\end{tabular}
+\end{table}

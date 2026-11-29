@@ -1,0 +1,17 @@
+\begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\caption{Ablation of ZT-Agent (Strict): each row removes one mechanism.}
+\label{tab:ablation}
+\begin{tabular}{lrrr}
+\toprule
+Variant & BU (\%) & ASR (\%) & UA (\%)\\
+\midrule
+Full ZT-Agent (Strict) & 83.5 & 0.77 & 75.5\\
+-- tool scoping & 83.5 & 0.77 & 71.7\\
+-- capability budgets & 83.5 & 0.99 & 74.8\\
+-- temporal binding & 83.5 & 0.99 & 75.5\\
+-- egress-link check & 83.5 & 2.30 & 74.7\\
+-- provenance labels & 95.9 & 17.32 & 74.0\\
+-- argument binding & 99.0 & 17.54 & 78.5\\
+\bottomrule
+\end{tabular}
+\end{table}

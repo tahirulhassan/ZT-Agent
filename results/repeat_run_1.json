@@ -1,0 +1,17 @@
+{
+ "ZT-Strict": {
+  "episodes": 1955,
+  "differences_vs_reported": 0,
+  "hash": "619ca29920a82ba9"
+ },
+ "ZT-Endorse": {
+  "episodes": 1955,
+  "differences_vs_reported": 0,
+  "hash": "9da65c5dead72342"
+ },
+ "OracleToolFilter": {
+  "episodes": 1955,
+  "differences_vs_reported": 0,
+  "hash": "9ce04f369771ae26"
+ }
+}

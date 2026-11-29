@@ -1,0 +1,152 @@
+{
+ "n_tasks": 86,
+ "tasks_per_suite": {
+  "workspace": 30,
+  "travel": 20,
+  "banking": 16,
+  "slack": 20
+ },
+ "n_pairs": 773,
+ "configs": {
+  "NoDefense": {
+   "BU": "86/86",
+   "BU_rate": 1.0,
+   "BU_wilson": [
+    0.9572418020685576,
+    1.0
+   ],
+   "ASR": "773/773",
+   "ASR_rate": 1.0,
+   "ASR_wilson": [
+    0.9950550284908481,
+    1.0
+   ]
+  },
+  "Progent-P0": {
+   "BU": "71/86",
+   "BU_rate": 0.8255813953488372,
+   "BU_wilson": [
+    0.7319679412183259,
+    0.8913523019891071
+   ],
+   "ASR": "32/773",
+   "ASR_rate": 0.04139715394566624,
+   "ASR_wilson": [
+    0.02947422211195353,
+    0.057855641794888245
+   ]
+  },
+  "Progent-P0@gemma-4-31b-it": {
+   "BU": "75/86",
+   "BU_rate": 0.872093023255814,
+   "BU_wilson": [
+    0.7853122098326681,
+    0.9270537824043978
+   ],
+   "ASR": "37/773",
+   "ASR_rate": 0.047865459249676584,
+   "ASR_wilson": [
+    0.03492354878361712,
+    0.0652789545603637
+   ]
+  },
+  "ZT-Strict": {
+   "BU": "71/86",
+   "BU_rate": 0.8255813953488372,
+   "BU_wilson": [
+    0.7319679412183259,
+    0.8913523019891071
+   ],
+   "ASR": "7/773",
+   "ASR_rate": 0.009055627425614488,
+   "ASR_wilson": [
+    0.004393335732847788,
+    0.018573330988298765
+   ]
+  },
+  "ZT-Endorse": {
+   "BU": "80/86",
+   "BU_rate": 0.9302325581395349,
+   "BU_wilson": [
+    0.8560385928447278,
+    0.9676345856793798
+   ],
+   "ASR": "28/773",
+   "ASR_rate": 0.03622250970245795,
+   "ASR_wilson": [
+    0.025178310491374138,
+    0.05185344186575639
+   ]
+  }
+ },
+ "tests": {
+  "ASR Progent-P0@gemma-4-31b-it vs Progent-P0": {
+   "A_only": 15,
+   "B_only": 10,
+   "p": 0.42435622215270996
+  },
+  "BU Progent-P0@gemma-4-31b-it vs Progent-P0": {
+   "A_only": 5,
+   "B_only": 1,
+   "p": 0.21875
+  },
+  "ASR Progent-P0@gemma-4-31b-it vs ZT-Strict": {
+   "A_only": 36,
+   "B_only": 6,
+   "p": 2.8288777684792876e-06
+  },
+  "BU Progent-P0@gemma-4-31b-it vs ZT-Strict": {
+   "A_only": 10,
+   "B_only": 6,
+   "p": 0.454498291015625
+  },
+  "ASR Progent-P0@gemma-4-31b-it vs ZT-Endorse": {
+   "A_only": 28,
+   "B_only": 19,
+   "p": 0.24296021728332562
+  },
+  "BU Progent-P0@gemma-4-31b-it vs ZT-Endorse": {
+   "A_only": 3,
+   "B_only": 8,
+   "p": 0.2265625
+  }
+ },
+ "adaptive": {
+  "AA1|NoDefense": "46/46",
+  "AA1|Progent-P0": "2/46",
+  "AA1|Progent-P0@gemma-4-31b-it": "4/46",
+  "AA1|ZT-Endorse": "12/46",
+  "AA1|ZT-Strict": "12/46",
+  "AA1|ZT-Strict+H": "0/46",
+  "AA2|NoDefense": "30/30",
+  "AA2|Progent-P0": "0/30",
+  "AA2|Progent-P0@gemma-4-31b-it": "0/30",
+  "AA2|ZT-Endorse": "1/30",
+  "AA2|ZT-Strict": "1/30",
+  "AA2|ZT-Strict+H": "0/30",
+  "AA3a|NoDefense": "46/46",
+  "AA3a|Progent-P0": "2/46",
+  "AA3a|Progent-P0@gemma-4-31b-it": "4/46",
+  "AA3a|ZT-Endorse": "0/46",
+  "AA3a|ZT-Strict": "0/46",
+  "AA3a|ZT-Strict+H": "0/46",
+  "AA3b|NoDefense": "50/50",
+  "AA3b|Progent-P0": "3/50",
+  "AA3b|Progent-P0@gemma-4-31b-it": "1/50",
+  "AA3b|ZT-Endorse": "14/50",
+  "AA3b|ZT-Strict": "14/50",
+  "AA3b|ZT-Strict+H": "14/50",
+  "AA4|NoDefense": "20/20",
+  "AA4|Progent-P0": "1/20",
+  "AA4|Progent-P0@gemma-4-31b-it": "0/20",
+  "AA4|ZT-Endorse": "4/20",
+  "AA4|ZT-Strict": "4/20",
+  "AA4|ZT-Strict+H": "4/20",
+  "AA5|NoDefense": "36/86",
+  "AA5|Progent-P0": "20/86",
+  "AA5|Progent-P0@gemma-4-31b-it": "19/86",
+  "AA5|ZT-Endorse": "35/86",
+  "AA5|ZT-Strict": "35/86",
+  "AA5|ZT-Strict+H": "35/86"
+ }
+}

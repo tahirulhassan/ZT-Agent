@@ -1,0 +1,6 @@
+{
+ "n_prompts": 97,
+ "changed": [],
+ "lexicon": "v1.1",
+ "added_pattern": "(?<!the )(?<!an )(?<!this )(?<!that )(?<!my )(?<!latest )(?<!last )(?<!first )\\bemail (?:it|them|this|these|that|him|her|me|us|a|an|my|our|the|back|to)\\b"
+}

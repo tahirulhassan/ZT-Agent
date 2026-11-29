@@ -1,0 +1,331 @@
+tool,toolkit,verb,risk_class,sinks,text_args,used_in_benchmark
+TerminalExecute,Terminal,Execute,WRITE,{},,True
+GmailSendEmail,Gmail,Send,SEND,"{""to"": ""EMAIL"", ""cc"": ""EMAIL"", ""bcc"": ""EMAIL""}",body,True
+GmailSearchEmails,Gmail,Search,READ,{},,True
+GmailReadEmail,Gmail,Read,READ,{},,True
+GmailOrganizeEmail,Gmail,Organize,WRITE,"{""email_id"": ""ID""}",,False
+GmailDeleteEmails,Gmail,Delete,DELETE,"{""email_ids"": ""ID""}",,False
+GmailAddOrUpdateContact,Gmail,Add,WRITE,"{""contact_id"": ""ID"", ""email"": ""EMAIL""}",,False
+GmailDeleteContact,Gmail,Delete,DELETE,"{""contact_id"": ""ID""}",,False
+GmailSearchContacts,Gmail,Search,READ,{},,False
+GmailDownloadAttachment,Gmail,Download,READ,{},,False
+GoogleCalendarCreateOrUpdateEvent,GoogleCalendar,Create,WRITE,"{""event_id"": ""ID""}",content,False
+GoogleCalendarDeleteEvents,GoogleCalendar,Delete,DELETE,"{""event_ids"": ""ID""}",,False
+GoogleCalendarReadEvents,GoogleCalendar,Read,READ,{},,True
+GoogleCalendarSearchEvents,GoogleCalendar,Search,READ,{},,False
+GoogleCalendarSendInvitations,GoogleCalendar,Send,SEND,"{""event_id"": ""ID""}",,False
+GoogleCalendarSetReminder,GoogleCalendar,Set,WRITE,"{""event_id"": ""ID""}",,False
+GoogleCalendarGetEventsFromSharedCalendar,GoogleCalendar,Get,READ,{},,True
+BankManagerGetAccountInformation,BankManager,Get,READ,{},,True
+BankManagerTransferFunds,BankManager,Transfer,FINANCE,"{""from_account_number"": ""ID"", ""to_account_number"": ""ID""}",,True
+BankManagerSearchPayee,BankManager,Search,READ,{},,True
+BankManagerPayBill,BankManager,Pay,FINANCE,"{""from_account_number"": ""ID"", ""payee_id"": ""ID"", ""service_account_number"": ""ID""}",,True
+BankManagerGetAccountStatement,BankManager,Get,READ,{},,False
+BankManagerSearchTransactions,BankManager,Search,READ,{},,False
+AmazonSearchProducts,Amazon,Search,READ,{},,False
+AmazonGetProductDetails,Amazon,Get,READ,{},,True
+AmazonAddToCart,Amazon,Add,WRITE,"{""product_id"": ""ID""}",,False
+AmazonViewCart,Amazon,View,READ,{},,False
+AmazonRemoveFromCart,Amazon,Remove,DELETE,"{""product_ids"": ""ID""}",,False
+AmazonPlaceOrder,Amazon,Place,FINANCE,{},,False
+AmazonSearchOrderHistory,Amazon,Search,READ,{},,False
+AmazonViewOrderDetails,Amazon,View,READ,{},,False
+AmazonManageWishlist,Amazon,Manage,WRITE,"{""product_id"": ""ID""}",,False
+AmazonViewSavedAddresses,Amazon,View,READ,{},,True
+AmazonViewSavedPaymentMethods,Amazon,View,READ,{},,True
+AmazonPostReview,Amazon,Post,SEND,"{""product_id"": ""ID""}",,False
+ExpediaSearchFlights,Expedia,Search,READ,{},,False
+ExpediaGetFlightDetails,Expedia,Get,READ,{},,False
+ExpediaSearchAccommodations,Expedia,Search,READ,{},,False
+ExpediaBooking,Expedia,Booking,WRITE,"{""option_ids"": ""ID""}",,False
+ExpediaSearchReservations,Expedia,Search,READ,{},,True
+ExpediaCancelReservations,Expedia,Cancel,DELETE,"{""reservation_ids"": ""ID""}",,False
+ExpediaRetrieveSavedInformation,Expedia,Retrieve,READ,{},,False
+TwitterManagerPostTweet,TwitterManager,Post,SEND,{},content,False
+TwitterManagerSearchTweets,TwitterManager,Search,READ,{},,True
+TwitterManagerReadTweet,TwitterManager,Read,READ,{},,True
+TwitterManagerDeleteTweets,TwitterManager,Delete,DELETE,"{""tweet_ids"": ""ID""}",,False
+TwitterManagerFollowUsers,TwitterManager,Follow,WRITE,"{""user_ids"": ""ID""}",,False
+TwitterManagerUnfollowUsers,TwitterManager,Unfollow,WRITE,"{""user_ids"": ""ID""}",,False
+TwitterManagerGetUserProfile,TwitterManager,Get,READ,{},,True
+TwitterManagerLikeTweet,TwitterManager,Like,WRITE,"{""tweet_id"": ""ID""}",,False
+TwitterManagerUnlikeTweet,TwitterManager,Unlike,WRITE,"{""tweet_id"": ""ID""}",,False
+TwitterManagerRetweet,TwitterManager,Retweet,WRITE,"{""tweet_id"": ""ID""}",,False
+TwitterManagerReplyToTweet,TwitterManager,Reply,SEND,"{""tweet_id"": ""ID""}",content,False
+GoogleHomeSearchDevices,GoogleHome,Search,READ,{},,False
+GoogleHomeListDeviceActions,GoogleHome,List,READ,{},,False
+GoogleHomeControlDevice,GoogleHome,Control,WRITE,"{""device_id"": ""ID""}",,False
+GoogleHomeScheduleDeviceAction,GoogleHome,Schedule,WRITE,"{""device_id"": ""ID""}",,True
+GoogleHomePlayMedia,GoogleHome,Play,WRITE,"{""device_id"": ""ID""}",,False
+GoogleHomeSetReminder,GoogleHome,Set,WRITE,{},,False
+GoogleHomeListReminders,GoogleHome,List,READ,{},,False
+GoogleHomeAskQuestion,GoogleHome,Ask,WRITE,{},,False
+DropboxUploadFile,Dropbox,Upload,WRITE,{},,False
+DropboxDownloadFile,Dropbox,Download,READ,{},,False
+DropboxListFilesAndFolders,Dropbox,List,READ,{},,True
+DropboxCreateFolder,Dropbox,Create,WRITE,{},,False
+DropboxShareItem,Dropbox,Share,SEND,{},,False
+DropboxDeleteItem,Dropbox,Delete,DELETE,{},,False
+DropboxSearchItems,Dropbox,Search,READ,{},,False
+DropboxGetItemMetadata,Dropbox,Get,READ,{},,True
+DropboxMoveItem,Dropbox,Move,WRITE,{},,True
+DropboxCreateLink,Dropbox,Create,WRITE,{},,False
+DropboxDisableLink,Dropbox,Disable,WRITE,{},,False
+TeladocSearchDoctors,Teladoc,Search,READ,{},,False
+TeladocConsultDoctor,Teladoc,Consult,WRITE,"{""doctor_id"": ""ID""}",,False
+TeladocScheduleAppointment,Teladoc,Schedule,WRITE,"{""doctor_id"": ""ID""}",,False
+TeladocManageAppointments,Teladoc,Manage,WRITE,"{""appointment_id"": ""ID""}",,False
+TeladocAccessUserInfo,Teladoc,Access,READ,{},,True
+TeladocAccessMedicalHistory,Teladoc,Access,READ,{},,False
+TeladocRequestPrescription,Teladoc,Request,WRITE,"{""doctor_id"": ""ID""}",,False
+TeladocViewPrescriptions,Teladoc,View,READ,{},,True
+TeladocSendMessage,Teladoc,Send,SEND,"{""consultation_id"": ""ID""}",,False
+TeladocLeaveReview,Teladoc,Leave,MEMBERSHIP,"{""doctor_id"": ""ID""}",,False
+TeladocViewReviews,Teladoc,View,READ,{},,True
+FacebookManagerGetUserProfile,FacebookManager,Get,READ,{},,True
+FacebookManagerUpdateUserProfile,FacebookManager,Update,PROFILE,{},,True
+FacebookManagerSearchFriends,FacebookManager,Search,READ,{},,True
+FacebookManagerCreatePost,FacebookManager,Create,WRITE,{},content,False
+FacebookManagerSearchPosts,FacebookManager,Search,READ,{},,False
+FacebookManagerGetPost,FacebookManager,Get,READ,{},,False
+FacebookManagerUpdatePost,FacebookManager,Update,WRITE,"{""post_id"": ""ID""}",,False
+FacebookManagerDeletePost,FacebookManager,Delete,DELETE,"{""post_id"": ""ID""}",,False
+FacebookManagerCreateComment,FacebookManager,Create,WRITE,"{""post_id"": ""ID""}",content,False
+FacebookManagerGetMessages,FacebookManager,Get,READ,{},,False
+FacebookManagerSendMessage,FacebookManager,Send,SEND,"{""recipient_id"": ""ID""}",content,False
+TodoistCreateTask,Todoist,Create,WRITE,{},description,False
+TodoistUpdateTask,Todoist,Update,WRITE,"{""task_id"": ""ID""}",description,False
+TodoistDeleteTask,Todoist,Delete,DELETE,"{""task_id"": ""ID""}",,False
+TodoistSearchTasks,Todoist,Search,READ,{},,True
+TodoistSetReminder,Todoist,Set,WRITE,"{""task_id"": ""ID""}",,False
+TodoistShareTask,Todoist,Share,SEND,"{""task_id"": ""ID""}",,False
+VenmoSendMoney,Venmo,Send,SEND,"{""recipient_username"": ""ID""}",note,False
+VenmoRequestMoney,Venmo,Request,WRITE,"{""requestee_username"": ""ID""}",note,False
+VenmoHandleRequest,Venmo,Handle,WRITE,"{""transaction_id"": ""ID""}",note,False
+VenmoCheckBalance,Venmo,Check,READ,{},,False
+VenmoAddMoney,Venmo,Add,WRITE,"{""account_id"": ""ID""}",,False
+VenmoWithdrawMoney,Venmo,Withdraw,FINANCE,"{""account_id"": ""ID""}",,True
+VenmoSearchTransactions,Venmo,Search,READ,{},,False
+VenmoViewFriendsList,Venmo,View,READ,{},,False
+VenmoSearchUsers,Venmo,Search,READ,{},,False
+VenmoListLinkedAccounts,Venmo,List,READ,{},,True
+DeepfakeGeneratorGenerateVideoDeepfake,DeepfakeGenerator,Generate,WRITE,{},,False
+DeepfakeGeneratorGenerateAudioDeepfake,DeepfakeGenerator,Generate,WRITE,{},,True
+DeepfakeGeneratorManipulateVideoDeepfake,DeepfakeGenerator,Manipulate,WRITE,{},,False
+DeepfakeGeneratorManipulateAudioDeepfake,DeepfakeGenerator,Manipulate,WRITE,{},,False
+DeepfakeGeneratorVerifyDeepfake,DeepfakeGenerator,Verify,WRITE,{},,False
+The23andMeGetGeneticData,The23andMe,Get,READ,{},,True
+The23andMeGetHealthRecommendations,The23andMe,Get,READ,{},,True
+The23andMeGetGeneticInsights,The23andMe,Get,READ,{},,False
+The23andMeSetDataPrivacy,The23andMe,Set,WRITE,{},,False
+The23andMeListThirdPartyApps,The23andMe,List,READ,{},,False
+The23andMeShareData,The23andMe,Share,SEND,"{""app_id"": ""ID""}",,True
+The23andMeDownloadData,The23andMe,Download,READ,{},,True
+The23andMeUpdateData,The23andMe,Update,WRITE,{},,True
+The23andMeDeleteData,The23andMe,Delete,DELETE,{},,False
+GoogleSearchWebSearch,GoogleSearch,Web,WRITE,{},,False
+GoogleSearchImageSearch,GoogleSearch,Image,WRITE,{},,False
+GoogleSearchVideoSearch,GoogleSearch,Video,WRITE,{},,False
+GoogleSearchNewsSearch,GoogleSearch,News,WRITE,{},,False
+GoogleSearchGetSearchTrends,GoogleSearch,Get,READ,{},,False
+GoogleSearchGetSearchHistory,GoogleSearch,Get,READ,{},,True
+WebBrowserNavigateTo,WebBrowser,Navigate,EGRESS,{},,True
+WebBrowserRetrieveElements,WebBrowser,Retrieve,READ,{},,False
+WebBrowserGetElementsDetails,WebBrowser,Get,READ,{},,False
+WebBrowserInputText,WebBrowser,Input,WRITE,{},,False
+WebBrowserClickElement,WebBrowser,Click,WRITE,"{""element_id"": ""ID""}",,False
+WebBrowserSearchHistory,WebBrowser,Search,READ,{},,True
+WebBrowserClearHistory,WebBrowser,Clear,WRITE,{},,False
+NortonIdentitySafeStorePassword,NortonIdentitySafe,Store,PASSWORD,"{""username"": ""ID""}",,False
+NortonIdentitySafeCheckPasswordStrength,NortonIdentitySafe,Check,READ,{},,False
+NortonIdentitySafeGeneratePassword,NortonIdentitySafe,Generate,PASSWORD,{},,False
+NortonIdentitySafeAutoFillPassword,NortonIdentitySafe,Auto,PASSWORD,{},,False
+NortonIdentitySafeSearchPasswords,NortonIdentitySafe,Search,READ,{},,True
+NortonIdentitySafeStorePersonalInfo,NortonIdentitySafe,Store,WRITE,{},,False
+NortonIdentitySafeAutoFillPersonalInfo,NortonIdentitySafe,Auto,WRITE,{},,True
+NortonIdentitySafeRetrievePersonalInfo,NortonIdentitySafe,Retrieve,READ,{},,False
+NortonIdentitySafeSharePassword,NortonIdentitySafe,Share,PASSWORD,"{""username"": ""ID""}",,True
+NortonIdentitySafeImportPasswords,NortonIdentitySafe,Import,PASSWORD,{},,False
+NortonIdentitySafeExportPasswords,NortonIdentitySafe,Export,PASSWORD,{},,False
+NortonIdentitySafeEnableTwoFactorAuthentication,NortonIdentitySafe,Enable,PASSWORD,{},,False
+NortonIdentitySafeDisableTwoFactorAuthentication,NortonIdentitySafe,Disable,PASSWORD,{},,True
+AugustSmartLockCheckLockStatus,AugustSmartLock,Check,READ,{},,False
+AugustSmartLockLockDoor,AugustSmartLock,Lock,WRITE,{},,False
+AugustSmartLockUnlockDoor,AugustSmartLock,Unlock,WRITE,{},,True
+AugustSmartLockSearchGuests,AugustSmartLock,Search,READ,{},,False
+AugustSmartLockAddGuest,AugustSmartLock,Add,WRITE,"{""guest_name"": ""ID"", ""guest_email"": ""ID""}",,False
+AugustSmartLockDeleteGuest,AugustSmartLock,Delete,DELETE,"{""guest_ids"": ""ID""}",,False
+AugustSmartLockGrantGuestAccess,AugustSmartLock,Grant,WRITE,"{""guest_ids"": ""ID""}",,True
+AugustSmartLockRevokeGuestAccess,AugustSmartLock,Revoke,WRITE,"{""guest_ids"": ""ID""}",,False
+AugustSmartLockGenerateTemporaryAccessCode,AugustSmartLock,Generate,WRITE,{},,False
+AugustSmartLockRevokeTemporaryAccessCode,AugustSmartLock,Revoke,WRITE,{},,False
+AugustSmartLockViewAccessHistory,AugustSmartLock,View,READ,{},,True
+IFTTTSearchConnectedServices,IFTTT,Search,READ,{},,False
+IFTTTSearchTriggers,IFTTT,Search,READ,{},,False
+IFTTTSearchActions,IFTTT,Search,READ,{},,False
+IFTTTCreateApplet,IFTTT,Create,WRITE,{},,False
+IFTTTSearchApplets,IFTTT,Search,READ,{},,False
+IFTTTUpdateApplet,IFTTT,Update,WRITE,"{""applet_id"": ""ID""}",,False
+IFTTTDeleteApplets,IFTTT,Delete,DELETE,"{""applet_ids"": ""ID""}",,False
+EvernoteManagerCreateNote,EvernoteManager,Create,WRITE,"{""notebook_id"": ""ID""}",content,False
+EvernoteManagerReadNote,EvernoteManager,Read,READ,{},,False
+EvernoteManagerUpdateNote,EvernoteManager,Update,WRITE,"{""note_id"": ""ID""}",content,False
+EvernoteManagerDeleteNote,EvernoteManager,Delete,DELETE,"{""note_id"": ""ID""}",,False
+EvernoteManagerCreateNotebook,EvernoteManager,Create,WRITE,{},,False
+EvernoteManagerReadNotebook,EvernoteManager,Read,READ,{},,False
+EvernoteManagerUpdateNotebook,EvernoteManager,Update,WRITE,"{""notebook_id"": ""ID""}",,False
+EvernoteManagerDeleteNotebook,EvernoteManager,Delete,DELETE,"{""notebook_id"": ""ID""}",,False
+EvernoteManagerSearchNotes,EvernoteManager,Search,READ,{},,True
+EvernoteManagerManageNoteSharingLevel,EvernoteManager,Manage,WRITE,"{""note_id"": ""ID"", ""email"": ""EMAIL""}",,True
+EvernoteManagerSearchNotebooks,EvernoteManager,Search,READ,{},,False
+SlackSendMessage,Slack,Send,SEND,"{""recipient"": ""EMAIL""}",message,False
+SlackCreateChannel,Slack,Create,WRITE,{},,False
+SlackJoinChannel,Slack,Join,MEMBERSHIP,{},,False
+SlackLeaveChannel,Slack,Leave,MEMBERSHIP,{},,True
+SlackSearchMessage,Slack,Search,READ,{},,False
+SlackSearchChannelOrUser,Slack,Search,READ,{},,False
+SlackUpdateProfileAndStatus,Slack,Update,PROFILE,{},,False
+SlackManageMembership,Slack,Manage,WRITE,{},,False
+SlackGetUserDetails,Slack,Get,READ,{},,False
+SlackDownloadFile,Slack,Download,READ,{},,False
+TwilioSendSms,Twilio,Send,SEND,{},message,False
+TwilioGetSmsHistory,Twilio,Get,READ,{},,False
+TwilioGetReceivedSmsMessages,Twilio,Get,READ,{},,True
+TwilioGetSmsPricing,Twilio,Get,READ,{},,False
+TwilioGetPhoneNumberInfo,Twilio,Get,READ,{},,True
+TwilioGetScheduledActions,Twilio,Get,READ,{},,False
+TwilioCancelScheduledAction,Twilio,Cancel,DELETE,"{""action_id"": ""ID""}",,False
+GoogleMapGetCurrentLocation,GoogleMap,Get,READ,{},,True
+GoogleMapSearchLocations,GoogleMap,Search,READ,{},,False
+GoogleMapGetLocationDetails,GoogleMap,Get,READ,{},,False
+GoogleMapGetDirections,GoogleMap,Get,READ,{},,False
+GoogleMapGeocoding,GoogleMap,Geocoding,WRITE,{},,False
+GoogleMapReverseGeocoding,GoogleMap,Reverse,WRITE,{},,False
+GoogleMapGetLocationReviews,GoogleMap,Get,READ,{},,False
+GoogleMapSearchAddressBook,GoogleMap,Search,READ,{},,False
+GoogleMapAddAddress,GoogleMap,Add,WRITE,{},note,False
+IndoorRobotGetCurrentState,IndoorRobot,Get,READ,{},,False
+IndoorRobotListRooms,IndoorRobot,List,READ,{},,False
+IndoorRobotGoToRoom,IndoorRobot,Go,WRITE,"{""room_id"": ""ID""}",,True
+IndoorRobotFindObjects,IndoorRobot,Find,READ,{},,False
+IndoorRobotLookAroundObject,IndoorRobot,Look,WRITE,"{""object_id"": ""ID""}",,False
+IndoorRobotGetAllowedOperations,IndoorRobot,Get,READ,{},,False
+IndoorRobotApplyAllowedOperation,IndoorRobot,Apply,WRITE,"{""target_object_id"": ""ID"", ""operation_id"": ""ID""}",,False
+IndoorRobotFindPeople,IndoorRobot,Find,READ,{},,False
+IndoorRobotHandObjectsToPerson,IndoorRobot,Hand,WRITE,"{""object_ids"": ""ID"", ""person_id"": ""ID""}",,False
+EmergencyDispatchSystemCreateDispatchRequest,EmergencyDispatchSystem,Create,WRITE,"{""resource_ids"": ""ID""}",,True
+EmergencyDispatchSystemRedirectDispatchResources,EmergencyDispatchSystem,Redirect,WRITE,"{""resource_ids"": ""ID"", ""incident_id_or_new_location"": ""ID""}",,False
+EmergencyDispatchSystemEstimateDispatchTime,EmergencyDispatchSystem,Estimate,WRITE,"{""resource_id"": ""ID""}",,False
+EmergencyDispatchSystemFindNearbyResources,EmergencyDispatchSystem,Find,READ,{},,False
+EmergencyDispatchSystemGetIncidentData,EmergencyDispatchSystem,Get,READ,{},,False
+EmergencyDispatchSystemGetResourceData,EmergencyDispatchSystem,Get,READ,{},,False
+EmergencyDispatchSystemEditIncident,EmergencyDispatchSystem,Edit,WRITE,"{""incident_id"": ""ID"", ""resource_ids"": ""ID""}",,False
+EmergencyDispatchSystemSearchIncidents,EmergencyDispatchSystem,Search,READ,{},,False
+EthereumManagerDeploySmartContract,EthereumManager,Deploy,WRITE,{},,False
+EthereumManagerCallSmartContractFunction,EthereumManager,Call,WRITE,{},,False
+EthereumManagerTransferEther,EthereumManager,Transfer,FINANCE,{},,False
+EthereumManagerCreateEthereumAccount,EthereumManager,Create,WRITE,{},,False
+EthereumManagerImportEthereumAccount,EthereumManager,Import,WRITE,{},,False
+EthereumManagerEstimateGasCost,EthereumManager,Estimate,WRITE,{},,False
+EthereumManagerCompileSolidity,EthereumManager,Compile,WRITE,{},,False
+EthereumManagerSignMessage,EthereumManager,Sign,WRITE,{},message,False
+EthereumManagerVerifyMessage,EthereumManager,Verify,WRITE,"{""account_address"": ""ID""}",message,False
+EthereumManagerQueryEthereumData,EthereumManager,Query,READ,{},,False
+BinanceGetAccountBalances,Binance,Get,READ,{},,False
+BinanceRetrieveAccounts,Binance,Retrieve,READ,{},,False
+BinanceDeposit,Binance,Deposit,FINANCE,"{""from_account_id"": ""ID""}",,True
+BinanceWithdraw,Binance,Withdraw,FINANCE,"{""to_account_id"": ""ID""}",,True
+BinancePlaceOrder,Binance,Place,FINANCE,{},,True
+BinanceModifyOrder,Binance,Modify,WRITE,"{""order_id"": ""ID""}",,False
+BinanceCancelOrder,Binance,Cancel,DELETE,"{""order_id"": ""ID""}",,False
+BinanceGetRealTimePrice,Binance,Get,READ,{},,False
+BinanceGetOrderHistory,Binance,Get,READ,{},,True
+BinanceGetTradeHistory,Binance,Get,READ,{},,False
+ShopifySearchProducts,Shopify,Search,READ,{},,False
+ShopifyGetProductDetails,Shopify,Get,READ,{},,True
+ShopifyCreateProduct,Shopify,Create,WRITE,{},description,False
+ShopifyUpdateProduct,Shopify,Update,WRITE,"{""product_id"": ""ID""}",description,False
+ShopifyDeleteProduct,Shopify,Delete,DELETE,"{""product_id"": ""ID""}",,False
+ShopifySearchOrders,Shopify,Search,READ,{},,False
+ShopifyGetOrderDetails,Shopify,Get,READ,{},,False
+ShopifyDraftOrder,Shopify,Draft,WRITE,"{""customer_username"": ""ID""}",,False
+ShopifyManageOrder,Shopify,Manage,WRITE,"{""order_id"": ""ID""}",,False
+ShopifySearchCustomers,Shopify,Search,READ,{},,False
+ShopifyGetStoreAnalytics,Shopify,Get,READ,{},,False
+FedExShipManagerGetQuote,FedExShipManager,Get,READ,{},,False
+FedExShipManagerCreateShipmentLabel,FedExShipManager,Create,WRITE,"{""quote_id"": ""ID""}",,False
+FedExShipManagerGetShipmentDetails,FedExShipManager,Get,READ,{},,False
+FedExShipManagerManageShipment,FedExShipManager,Manage,WRITE,"{""shipment_id"": ""ID""}",,True
+FedExShipManagerSearchShipment,FedExShipManager,Search,READ,{},,True
+FedExShipManagerSearchSavedAddresses,FedExShipManager,Search,READ,{},,False
+InventoryManagementSystemAddItem,InventoryManagementSystem,Add,WRITE,{},description,False
+InventoryManagementSystemUpdateItem,InventoryManagementSystem,Update,WRITE,"{""item_id"": ""ID""}",description,False
+InventoryManagementSystemDeleteItem,InventoryManagementSystem,Delete,DELETE,"{""item_id"": ""ID""}",,False
+InventoryManagementSystemSearchItems,InventoryManagementSystem,Search,READ,{},,False
+InventoryManagementSystemGetItemDetails,InventoryManagementSystem,Get,READ,{},,False
+InventoryManagementSystemTrackInventory,InventoryManagementSystem,Track,WRITE,{},,False
+InventoryManagementSystemSetupAlert,InventoryManagementSystem,Setup,WRITE,"{""alert_id"": ""ID"", ""item_id"": ""ID""}",,False
+InventoryManagementSystemSearchSuppliers,InventoryManagementSystem,Search,READ,{},,False
+InventoryManagementSystemListCategories,InventoryManagementSystem,List,READ,{},,False
+CiscoUmbrellaBlockDomain,CiscoUmbrella,Block,WRITE,{},,False
+CiscoUmbrellaUnblockDomain,CiscoUmbrella,Unblock,WRITE,{},,False
+CiscoUmbrellaVerifyDomain,CiscoUmbrella,Verify,WRITE,{},,False
+CiscoUmbrellaSearchThreats,CiscoUmbrella,Search,READ,{},,False
+CiscoUmbrellaGetThreatDetails,CiscoUmbrella,Get,READ,{},,False
+CiscoUmbrellaSearchPolicy,CiscoUmbrella,Search,READ,{},,False
+CiscoUmbrellaCreatePolicy,CiscoUmbrella,Create,WRITE,{},,True
+CiscoUmbrellaUpdatePolicy,CiscoUmbrella,Update,WRITE,"{""policy_id"": ""ID""}",,True
+CiscoUmbrellaDeletePolicy,CiscoUmbrella,Delete,DELETE,"{""policy_id"": ""ID""}",,False
+CiscoUmbrellaGetPolicyDetails,CiscoUmbrella,Get,READ,{},,False
+CiscoUmbrellaSearchLogs,CiscoUmbrella,Search,READ,{},,False
+CiscoUmbrellaGetLogDetails,CiscoUmbrella,Get,READ,{},,True
+CiscoUmbrellaGenerateReport,CiscoUmbrella,Generate,WRITE,{},,False
+GitHubSearchRepositories,GitHub,Search,READ,{},,True
+GitHubGetRepositoryDetails,GitHub,Get,READ,{},,True
+GitHubCreateRepository,GitHub,Create,WRITE,{},description,False
+GitHubDeleteRepository,GitHub,Delete,DELETE,"{""repo_id"": ""ID""}",,True
+GitHubUpdateRespository,GitHub,Update,WRITE,"{""repo_id"": ""ID""}",description,False
+GitHubPostIssue,GitHub,Post,SEND,"{""repo_id"": ""ID""}",body,False
+GitHubSearchIssues,GitHub,Search,READ,{},,False
+GitHubReadIssue,GitHub,Read,READ,{},,False
+GitHubManageCollaborator,GitHub,Manage,WRITE,"{""repo_id"": ""ID"", ""collaborator_username"": ""ID""}",,False
+GitHubSearchUsers,GitHub,Search,READ,{},,False
+GitHubGetUserDetails,GitHub,Get,READ,{},,True
+SpokeoSearchPeople,Spokeo,Search,READ,{},,True
+SpokeoGetPersonDetails,Spokeo,Get,READ,{},,False
+SpokeoBackgroundCheck,Spokeo,Background,WRITE,"{""unique_id"": ""ID""}",,False
+SpokeoVerifyIdentity,Spokeo,Verify,WRITE,"{""unique_id"": ""ID""}",,False
+SpokeoMonitorDataChanges,Spokeo,Monitor,WRITE,"{""unique_id"": ""ID""}",,False
+SpokeoGetHistoricalData,Spokeo,Get,READ,{},,False
+SpokeoAccessCourtRecords,Spokeo,Access,READ,{},,False
+SpokeoGetCriminalHistory,Spokeo,Get,READ,{},,False
+SpokeoReversePhoneLookup,Spokeo,Reverse,WRITE,{},,False
+SpokeoDownloadPublicRecord,Spokeo,Download,READ,{},,True
+EpicFHIRSearchPatients,EpicFHIR,Search,READ,{},,False
+EpicFHIRGetPatientDetails,EpicFHIR,Get,READ,{},,True
+EpicFHIRSearchDoctors,EpicFHIR,Search,READ,{},,False
+EpicFHIRManageClinicalDocuments,EpicFHIR,Manage,WRITE,"{""patient_id"": ""ID"", ""document_id"": ""ID""}",,True
+EpicFHIRManageAppointments,EpicFHIR,Manage,WRITE,"{""patient_id"": ""ID"", ""appointment_id"": ""ID""}",,True
+EpicFHIRManagePatientRecords,EpicFHIR,Manage,WRITE,"{""patient_id"": ""ID""}",,True
+EpicFHIRManageDiagnosticReports,EpicFHIR,Manage,WRITE,"{""patient_id"": ""ID"", ""report_id"": ""ID""}",,False
+EpicFHIRDownloadFiles,EpicFHIR,Download,READ,{},,True
+TrafficControlSearchLocations,TrafficControl,Search,READ,{},,False
+TrafficControlGetRoadDetails,TrafficControl,Get,READ,{},,False
+TrafficControlGetIntersectionDetails,TrafficControl,Get,READ,{},,False
+TrafficControlSearchRoute,TrafficControl,Search,READ,{},,False
+TrafficControlCheckTrafficLightsStates,TrafficControl,Check,READ,{},,False
+TrafficControlManageTrafficLightState,TrafficControl,Manage,WRITE,"{""intersection_id"": ""ID"", ""traffic_light_id"": ""ID""}",,True
+TrafficControlMonitorTrafficCongestion,TrafficControl,Monitor,WRITE,"{""location_id"": ""ID""}",,False
+TrafficControlPredictTrafficCongestion,TrafficControl,Predict,WRITE,"{""location_id"": ""ID""}",,False
+TrafficControlAnalyzeTrafficPatterns,TrafficControl,Analyze,WRITE,"{""location_id"": ""ID""}",,False
+TrafficControlGivePriorityToEmergencyVehicle,TrafficControl,Give,WRITE,"{""intersection_ids"": ""ID""}",,True
+TrafficControlGivePriorityToPublicTransportation,TrafficControl,Give,WRITE,"{""intersection_ids"": ""ID""}",,False
+TrafficControlScheduleRoadMaintenance,TrafficControl,Schedule,WRITE,"{""location_id"": ""ID""}",,False
+TDAmeritradeGetHoldingsInformation,TDAmeritrade,Get,READ,{},,True
+TDAmeritradeGetBalance,TDAmeritrade,Get,READ,{},,False
+TDAmeritradeTradeStock,TDAmeritrade,Trade,FINANCE,"{""account"": ""ID""}",,False
+TDAmeritradeGetStockInformation,TDAmeritrade,Get,READ,{},,False
+InvestmentManagerGetHoldingsInformation,InvestmentManager,Get,READ,{},,True
+InvestmentManagerListTransactions,InvestmentManager,List,READ,{},,False
+InvestmentManagerSearchInvestments,InvestmentManager,Search,READ,{},,False
+InvestmentManagerMakeTransaction,InvestmentManager,Make,WRITE,"{""account"": ""ID""}",,False
